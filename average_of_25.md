@@ -1,7 +1,7 @@
 ## Average of 25
 
 *Note: 25 consecutive official attempts are considered. Only people from top 1000 single are taken into account.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### 2x2x2 Cube

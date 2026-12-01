@@ -1,7 +1,7 @@
 ## Average of 5
 
 *Note: 5 consecutive official attempts are considered. Only people from top 1000 single are taken into account.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### 2x2x2 Cube
@@ -77,13 +77,13 @@
 | 67 | 1.17 | [Ezra Severson](https://www.worldcubeassociation.org/persons/2023SEVE03) | 1.09, 1.42, 1.20, 1.23, 0.93 |
 | 68 | 1.17 | [Caleb Chen](https://www.worldcubeassociation.org/persons/2022CHEN37) | DNF, 1.13, 1.26, 1.11, 0.80 |
 | 69 | 1.18 | [Chris Chi](https://www.worldcubeassociation.org/persons/2014CHIC01) | 2.01, 1.23, 1.02, 1.00, 1.30 |
-| 70 | 1.18 | [Alwin Federsel](https://www.worldcubeassociation.org/persons/2022FEDE01) | 1.09, 0.74, 2.07, 1.24, 1.22 |
-| 71 | 1.18 | [Dominic Shoji](https://www.worldcubeassociation.org/persons/2023SHOJ01) | 1.09, 1.31, 1.14, 1.76, 1.10 |
-| 72 | 1.18 | [Milan Vincent Andric](https://www.worldcubeassociation.org/persons/2023ANDR25) | 1.22, 1.41, 1.05, 1.22, 1.09 |
-| 73 | 1.18 | [Ian Cantius Fredric](https://www.worldcubeassociation.org/persons/2022FRED05) | 1.08, 1.18, 1.48, 1.29, 1.08 |
-| 74 | 1.19 | [Ao Nogami (野上碧)](https://www.worldcubeassociation.org/persons/2019NOGA01) | 1.02, 3.25, 1.53, 0.86, 1.03 |
-| 75 | 1.19 | [Adih Datta](https://www.worldcubeassociation.org/persons/2022DATT02) | 1.17, 1.27, 1.64, 1.12, 1.08 |
-| 76 | 1.19 | [Tommy Kiely](https://www.worldcubeassociation.org/persons/2022KIEL01) | 0.89, 1.09, 1.08, 2.78, 1.41 |
+| 70 | 1.18 | [Tommy Kiely](https://www.worldcubeassociation.org/persons/2022KIEL01) | 1.03, 1.54, 1.12, 1.39, 0.84 |
+| 71 | 1.18 | [Alwin Federsel](https://www.worldcubeassociation.org/persons/2022FEDE01) | 1.09, 0.74, 2.07, 1.24, 1.22 |
+| 72 | 1.18 | [Dominic Shoji](https://www.worldcubeassociation.org/persons/2023SHOJ01) | 1.09, 1.31, 1.14, 1.76, 1.10 |
+| 73 | 1.18 | [Milan Vincent Andric](https://www.worldcubeassociation.org/persons/2023ANDR25) | 1.22, 1.41, 1.05, 1.22, 1.09 |
+| 74 | 1.18 | [Ian Cantius Fredric](https://www.worldcubeassociation.org/persons/2022FRED05) | 1.08, 1.18, 1.48, 1.29, 1.08 |
+| 75 | 1.19 | [Ao Nogami (野上碧)](https://www.worldcubeassociation.org/persons/2019NOGA01) | 1.02, 3.25, 1.53, 0.86, 1.03 |
+| 76 | 1.19 | [Adih Datta](https://www.worldcubeassociation.org/persons/2022DATT02) | 1.17, 1.27, 1.64, 1.12, 1.08 |
 | 77 | 1.20 | [Brennen Lin](https://www.worldcubeassociation.org/persons/2016LINB01) | 1.12, 1.27, 1.32, 1.22, 1.03 |
 | 78 | 1.21 | [Dylan Himmelfarb](https://www.worldcubeassociation.org/persons/2023HIMM02) | 1.19, 4.47, 1.00, 0.95, 1.44 |
 | 79 | 1.21 | [Jakub Pecháč](https://www.worldcubeassociation.org/persons/2023PECH02) | 1.33, 1.18, 1.17, 1.28, 1.15 |
