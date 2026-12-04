@@ -1,7 +1,7 @@
 ## Average of 25
 
 *Note: 25 consecutive official attempts are considered. Only people from top 1000 single are taken into account.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 
 ### 2x2x2 Cube
@@ -90,7 +90,7 @@
 | 80 | 1.56 | [Zihao Gu (顾子豪)](https://www.worldcubeassociation.org/persons/2025GUZI01) | 1.49, 1.64, 2.24, 1.26, 1.36, 1.91, 2.45, 1.11, 1.63, 1.28, 4.74, 1.41, 1.39, 1.31, 1.55, 1.40, 1.40, 1.08, 1.75, 1.44, 1.65, 1.47, DNF, 1.30, 1.36 |
 | 81 | 1.57 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) | 1.53, 1.54, 1.45, 1.20, 1.53, 1.26, 1.06, 1.25, 1.51, 1.11, 1.57, 2.53, 1.32, 1.54, 1.94, 1.78, 3.87, 1.59, 1.99, 1.14, 1.29, 3.15, 2.33, 1.18, 1.40 |
 | 82 | 1.57 | [Niklas Aasen Eliasson](https://www.worldcubeassociation.org/persons/2021ELIA01) | 1.49, 1.79, 1.40, 2.62, 1.19, 1.69, 1.40, 1.01, 1.58, 1.71, 1.97, 1.23, 1.66, 1.49, 1.24, DNF, 1.12, 1.28, 2.13, 1.60, 2.21, 1.61, 1.30, 1.64, 1.33 |
-| 83 | 1.57 | [Lachlan Adams-Romyn](https://www.worldcubeassociation.org/persons/2022ADAM01) | 1.35, 1.30, 1.50, 1.64, 1.57, 1.59, 1.44, 1.21, 2.43, 1.54, 1.26, 1.64, 2.18, DNF, 1.22, 2.40, 1.41, 1.78, 1.85, 1.81, 1.50, 1.40, 1.20, 0.85, 1.43 |
+| 83 | 1.57 | [L Adams-Romyn](https://www.worldcubeassociation.org/persons/2022ADAM01) | 1.35, 1.30, 1.50, 1.64, 1.57, 1.59, 1.44, 1.21, 2.43, 1.54, 1.26, 1.64, 2.18, DNF, 1.22, 2.40, 1.41, 1.78, 1.85, 1.81, 1.50, 1.40, 1.20, 0.85, 1.43 |
 | 84 | 1.57 | [Gabriel Alonso Ibáñez Miranda](https://www.worldcubeassociation.org/persons/2022MIRA06) | 1.71, 1.19, 1.33, 1.86, 1.22, 1.67, 1.46, 1.45, 1.52, 1.91, 1.67, 1.53, 1.55, 1.39, 1.59, 1.46, 2.89, 1.62, 1.95, 1.47, 1.10, 1.60, 1.40, 2.16, 1.71 |
 | 85 | 1.58 | [Chenhao Ma (马晨皓)](https://www.worldcubeassociation.org/persons/2017MACH03) | 1.33, 1.27, 1.84, 1.62, 1.92, 1.38, 1.55, 1.79, 0.69, 1.61, 1.53, 1.49, 2.26, 1.10, 1.39, 2.89, 1.62, 2.09, 1.12, 2.22, 1.79, 1.36, 1.30, 1.28, 1.58 |
 | 86 | 1.58 | [Bartosz Łebkowski](https://www.worldcubeassociation.org/persons/2021LEBK01) | 1.05, 1.07, 1.58, 1.67, 1.30, 2.48, 1.87, 0.99, 2.55, 1.82, 1.80, 1.83, 1.04, 1.15, 2.15, 1.46, 1.80, 1.98, 1.00, 1.12, 1.82, 2.79, 1.14, 1.07, 2.06 |
