@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### 2x2x2 Cube - Single
@@ -115,10 +115,10 @@
 | :--- | :--- | ---: | :--- | :--- | :--- |
 | 1 | [Sujan Feist](https://www.worldcubeassociation.org/persons/2016FEIS01) | **0.86** | United States | [Cubing the Coast MS 2026](https://www.worldcubeassociation.org/competitions/CubingtheCoastMS2026) | 0.85, 2.97, 0.81, 0.91, 0.66 |
 | 2 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **0.86** | Poland | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 0.81, 0.77, 1.08, 0.89, 0.89 |
-| 3 | [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) | **0.90** | China | [Singapore Championship 2026](https://www.worldcubeassociation.org/competitions/SingaporeChampionship2026) | 1.01, 0.91, 0.77, 0.52, 1.59 |
-| 4 | [Nigel Phang](https://www.worldcubeassociation.org/persons/2022PHAN03) | **0.94** | Singapore | [Singapore Warm Up January 2026](https://www.worldcubeassociation.org/competitions/SingaporeWarmUpJanuary2026) | 1.11, 0.78, 0.89, 0.83, 1.65 |
-| 5 | [Seth Nasol](https://www.worldcubeassociation.org/persons/2023NASO01) | **0.98** | New Zealand | [Christchurch Winter 2026](https://www.worldcubeassociation.org/competitions/ChristchurchWinter2026) | 0.93, 0.83, 1.17, 0.73, 1.25 |
-| 6 | [Zayn Khanani](https://www.worldcubeassociation.org/persons/2018KHAN28) | **0.99** | United States | [DFW Cubing Winter 2026](https://www.worldcubeassociation.org/competitions/DFWCubingWinter2026) | 6.22, 0.85, 0.94, 0.75, 1.18 |
+| 3 | [Zayn Khanani](https://www.worldcubeassociation.org/persons/2018KHAN28) | **0.88** | United States | [River Hill Fall 2026](https://www.worldcubeassociation.org/competitions/RiverHillFall2026) | 1.10, 0.92, 0.79, 0.63, 0.94 |
+| 4 | [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) | **0.90** | China | [Singapore Championship 2026](https://www.worldcubeassociation.org/competitions/SingaporeChampionship2026) | 1.01, 0.91, 0.77, 0.52, 1.59 |
+| 5 | [Nigel Phang](https://www.worldcubeassociation.org/persons/2022PHAN03) | **0.94** | Singapore | [Singapore Warm Up January 2026](https://www.worldcubeassociation.org/competitions/SingaporeWarmUpJanuary2026) | 1.11, 0.78, 0.89, 0.83, 1.65 |
+| 6 | [Seth Nasol](https://www.worldcubeassociation.org/persons/2023NASO01) | **0.98** | New Zealand | [Christchurch Winter 2026](https://www.worldcubeassociation.org/competitions/ChristchurchWinter2026) | 0.93, 0.83, 1.17, 0.73, 1.25 |
 | 7 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | **0.99** | Spain | [Sarriguren Open 2026](https://www.worldcubeassociation.org/competitions/SarrigurenOpen2026) | 0.84, 0.80, 1.10, 1.03, 2.93 |
 | 8 | [Emanuel Schelin](https://www.worldcubeassociation.org/persons/2022SCHE13) | **1.01** | Sweden | [Alekuben 2026](https://www.worldcubeassociation.org/competitions/Alekuben2026) | 0.81, 1.11, 0.85, 1.07, DNF |
 | 9 | [Roman Rudakov](https://www.worldcubeassociation.org/persons/2022RUDA02) | **1.01** | Australia | [Belgrave Open 2026](https://www.worldcubeassociation.org/competitions/BelgraveOpen2026) | 0.97, 0.89, 1.18, 0.88, DNF |
