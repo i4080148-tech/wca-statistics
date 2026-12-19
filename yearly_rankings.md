@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### 2x2x2 Cube - Single
@@ -88,26 +88,26 @@
 | 78 | [Chenhao Ma (马晨皓)](https://www.worldcubeassociation.org/persons/2017MACH03) | **0.69** | China | [Beijing Winter 2026](https://www.worldcubeassociation.org/competitions/BeijingWinter2026) | 0.69, 1.61, 1.53, 1.49, 2.26 |
 | 79 | [Zijian Cai (蔡子健)](https://www.worldcubeassociation.org/persons/2017CAIZ03) | **0.69** | China | [Nanning Open 2026](https://www.worldcubeassociation.org/competitions/NanningOpen2026) | 0.69, 1.89, 1.52, 1.57, 3.90 |
 | 80 | [Ben Stokes](https://www.worldcubeassociation.org/persons/2018STOK01) | **0.69** | United Kingdom | [Sheffield Spring 2026](https://www.worldcubeassociation.org/competitions/SheffieldSpring2026) | 1.17, 0.69, 4.84, 1.91, 4.27 |
-| 81 | [Ryan Dyer](https://www.worldcubeassociation.org/persons/2022DYER02) | **0.69** | New Zealand | [NZ Cubing Decathlon 2026](https://www.worldcubeassociation.org/competitions/NZCubingDecathlon2026) | 2.19, 8.97, 4.29, 3.44, 0.69 |
-| 82 | [Narawit Suwansin](https://www.worldcubeassociation.org/persons/2023SUWA02) | **0.69** | Thailand | [Bravo BKK Cube Master 2026](https://www.worldcubeassociation.org/competitions/BravoBKKCubeMaster2026) | 0.69, DNF, 3.06, 2.88, 2.59 |
-| 83 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | **0.69** | Spain | [Gares Open 2026](https://www.worldcubeassociation.org/competitions/GaresOpen2026) | 2.28, 1.97, 1.58, 1.63, 0.69 |
-| 84 | [Charles Jerome](https://www.worldcubeassociation.org/persons/2016JERO01) | **0.70** | United States | [Virginia Championship 2026](https://www.worldcubeassociation.org/competitions/VirginiaChampionship2026) | 2.01, 0.70, 1.79, 2.08, 1.32 |
-| 85 | [Connor Johnson](https://www.worldcubeassociation.org/persons/2022JOHN14) | **0.70** | New Zealand | [NZ Cubing in the Capital 2026](https://www.worldcubeassociation.org/competitions/NZCubingintheCapital2026) | 1.56, 1.30, 0.70, 1.16, 1.68 |
-| 86 | [Evan Waters](https://www.worldcubeassociation.org/persons/2023WATE01) | **0.70** | United States | [NAC Prep in Palisades 2026](https://www.worldcubeassociation.org/competitions/NACPrepinPalisades2026) | 1.59, 3.02, 1.67, 0.70, 3.59 |
-| 87 | [Woravich Namthong (วรวิช น้ำทอง)](https://www.worldcubeassociation.org/persons/2023NAMT02) | **0.70** | Thailand | [Bravo BKK Cube Master 2026](https://www.worldcubeassociation.org/competitions/BravoBKKCubeMaster2026) | 0.70, 3.40, 1.80, 2.61, 2.26 |
-| 88 | [Ezra Severson](https://www.worldcubeassociation.org/persons/2023SEVE03) | **0.70** | United States | [Davis Winter 2026](https://www.worldcubeassociation.org/competitions/DavisWinter2026) | 2.28, 0.70, 2.65, DNF, 0.75 |
-| 89 | [Tian Xia (夏天)](https://www.worldcubeassociation.org/persons/2023XIAT01) | **0.70** | China | [Xuzhou Zenith 2026](https://www.worldcubeassociation.org/competitions/XuzhouZenith2026) | 1.04, 0.70, 1.26, 1.40, 1.40 |
-| 90 | [Zhengjing Lin (林正璟)](https://www.worldcubeassociation.org/persons/2025LINZ01) | **0.70** | China | [Xianju NxN 2026](https://www.worldcubeassociation.org/competitions/XianjuNxN2026) | 2.59, 2.31, 2.20, 2.12, 0.70 |
-| 91 | [Antto Pitkänen](https://www.worldcubeassociation.org/persons/2017PITK01) | **0.71** | Finland | [Uppsalaligan 2: Stack - 2026](https://www.worldcubeassociation.org/competitions/Uppsalaligan2Stack2026) | 3.26, 3.37, 1.61, 0.71, 4.52 |
-| 92 | [Phoenix Patterson](https://www.worldcubeassociation.org/persons/2018PATT04) | **0.71** | Australia | [Melbourne Summer 2026](https://www.worldcubeassociation.org/competitions/MelbourneSummer2026) | 0.71, 1.48, 1.32, 1.12, 2.61 |
-| 93 | [Nathan Phillips](https://www.worldcubeassociation.org/persons/2021PHIL05) | **0.71** | United States | [Cheese Cubing Wisconsin 2026](https://www.worldcubeassociation.org/competitions/CheeseCubingWisconsin2026) | 3.44, 0.71, 5.41, 1.99, 2.21 |
-| 94 | [Pep Edén](https://www.worldcubeassociation.org/persons/2021EDEN01) | **0.71** | Sweden | [Nuntorp Open 2026](https://www.worldcubeassociation.org/competitions/NuntorpOpen2026) | 0.71, 2.05, DNF, 0.99, DNF |
-| 95 | [Curtis Chai](https://www.worldcubeassociation.org/persons/2022CHAI02) | **0.71** | United States | [Cubing in Westerly RI 2026](https://www.worldcubeassociation.org/competitions/CubinginWesterlyRI2026) | 3.01, 1.60, 0.71, 4.50, 0.93 |
-| 96 | [Emanuel Skålberg](https://www.worldcubeassociation.org/persons/2022SKAL01) | **0.71** | Sweden | [Solvermalm 2026](https://www.worldcubeassociation.org/competitions/Solvermalm2026) | 3.07, 2.96, 2.36, 0.71, 2.00 |
-| 97 | [Panashe Sharma](https://www.worldcubeassociation.org/persons/2022SHAR36) | **0.71** | United States | [Virginia Championship 2026](https://www.worldcubeassociation.org/competitions/VirginiaChampionship2026) | 2.02, 0.71, 1.61, 1.57, 1.59 |
-| 98 | [Ludvig Held](https://www.worldcubeassociation.org/persons/2023HELD02) | **0.71** | Sweden | [Solvermalm 2026](https://www.worldcubeassociation.org/competitions/Solvermalm2026) | 1.95, 1.52, 3.21, 0.71, 2.01 |
-| 99 | [Jack Hamilton](https://www.worldcubeassociation.org/persons/2023HAMI08) | **0.71** | United States | [Ohio State 2-4all 2026](https://www.worldcubeassociation.org/competitions/OhioState24all2026) | 0.71, 3.01, 2.21, 1.94, 2.65 |
-| 100 | [Dylan Cossin](https://www.worldcubeassociation.org/persons/2016COSS01) | **0.73** | United States | [Chillin' in Chesterton 2026](https://www.worldcubeassociation.org/competitions/ChillininChesterton2026) | 2.43, 0.73, DNF, 5.07, 4.10 |
+| 81 | [Elyas Eyou](https://www.worldcubeassociation.org/persons/2018EYOU02) | **0.69** | New Zealand | [WCA Oceanic Championship 2026](https://www.worldcubeassociation.org/competitions/OC2026) | 1.77, 1.74, 4.92, 2.44, 0.69 |
+| 82 | [Ryan Dyer](https://www.worldcubeassociation.org/persons/2022DYER02) | **0.69** | New Zealand | [NZ Cubing Decathlon 2026](https://www.worldcubeassociation.org/competitions/NZCubingDecathlon2026) | 2.19, 8.97, 4.29, 3.44, 0.69 |
+| 83 | [Narawit Suwansin](https://www.worldcubeassociation.org/persons/2023SUWA02) | **0.69** | Thailand | [Bravo BKK Cube Master 2026](https://www.worldcubeassociation.org/competitions/BravoBKKCubeMaster2026) | 0.69, DNF, 3.06, 2.88, 2.59 |
+| 84 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | **0.69** | Spain | [Gares Open 2026](https://www.worldcubeassociation.org/competitions/GaresOpen2026) | 2.28, 1.97, 1.58, 1.63, 0.69 |
+| 85 | [Charles Jerome](https://www.worldcubeassociation.org/persons/2016JERO01) | **0.70** | United States | [Virginia Championship 2026](https://www.worldcubeassociation.org/competitions/VirginiaChampionship2026) | 2.01, 0.70, 1.79, 2.08, 1.32 |
+| 86 | [Connor Johnson](https://www.worldcubeassociation.org/persons/2022JOHN14) | **0.70** | New Zealand | [NZ Cubing in the Capital 2026](https://www.worldcubeassociation.org/competitions/NZCubingintheCapital2026) | 1.56, 1.30, 0.70, 1.16, 1.68 |
+| 87 | [Evan Waters](https://www.worldcubeassociation.org/persons/2023WATE01) | **0.70** | United States | [NAC Prep in Palisades 2026](https://www.worldcubeassociation.org/competitions/NACPrepinPalisades2026) | 1.59, 3.02, 1.67, 0.70, 3.59 |
+| 88 | [Woravich Namthong (วรวิช น้ำทอง)](https://www.worldcubeassociation.org/persons/2023NAMT02) | **0.70** | Thailand | [Bravo BKK Cube Master 2026](https://www.worldcubeassociation.org/competitions/BravoBKKCubeMaster2026) | 0.70, 3.40, 1.80, 2.61, 2.26 |
+| 89 | [Ezra Severson](https://www.worldcubeassociation.org/persons/2023SEVE03) | **0.70** | United States | [Davis Winter 2026](https://www.worldcubeassociation.org/competitions/DavisWinter2026) | 2.28, 0.70, 2.65, DNF, 0.75 |
+| 90 | [Tian Xia (夏天)](https://www.worldcubeassociation.org/persons/2023XIAT01) | **0.70** | China | [Xuzhou Zenith 2026](https://www.worldcubeassociation.org/competitions/XuzhouZenith2026) | 1.04, 0.70, 1.26, 1.40, 1.40 |
+| 91 | [Zhengjing Lin (林正璟)](https://www.worldcubeassociation.org/persons/2025LINZ01) | **0.70** | China | [Xianju NxN 2026](https://www.worldcubeassociation.org/competitions/XianjuNxN2026) | 2.59, 2.31, 2.20, 2.12, 0.70 |
+| 92 | [Antto Pitkänen](https://www.worldcubeassociation.org/persons/2017PITK01) | **0.71** | Finland | [Uppsalaligan 2: Stack - 2026](https://www.worldcubeassociation.org/competitions/Uppsalaligan2Stack2026) | 3.26, 3.37, 1.61, 0.71, 4.52 |
+| 93 | [Phoenix Patterson](https://www.worldcubeassociation.org/persons/2018PATT04) | **0.71** | Australia | [Melbourne Summer 2026](https://www.worldcubeassociation.org/competitions/MelbourneSummer2026) | 0.71, 1.48, 1.32, 1.12, 2.61 |
+| 94 | [Nathan Phillips](https://www.worldcubeassociation.org/persons/2021PHIL05) | **0.71** | United States | [Cheese Cubing Wisconsin 2026](https://www.worldcubeassociation.org/competitions/CheeseCubingWisconsin2026) | 3.44, 0.71, 5.41, 1.99, 2.21 |
+| 95 | [Pep Edén](https://www.worldcubeassociation.org/persons/2021EDEN01) | **0.71** | Sweden | [Nuntorp Open 2026](https://www.worldcubeassociation.org/competitions/NuntorpOpen2026) | 0.71, 2.05, DNF, 0.99, DNF |
+| 96 | [Curtis Chai](https://www.worldcubeassociation.org/persons/2022CHAI02) | **0.71** | United States | [Cubing in Westerly RI 2026](https://www.worldcubeassociation.org/competitions/CubinginWesterlyRI2026) | 3.01, 1.60, 0.71, 4.50, 0.93 |
+| 97 | [Emanuel Skålberg](https://www.worldcubeassociation.org/persons/2022SKAL01) | **0.71** | Sweden | [Solvermalm 2026](https://www.worldcubeassociation.org/competitions/Solvermalm2026) | 3.07, 2.96, 2.36, 0.71, 2.00 |
+| 98 | [Panashe Sharma](https://www.worldcubeassociation.org/persons/2022SHAR36) | **0.71** | United States | [Virginia Championship 2026](https://www.worldcubeassociation.org/competitions/VirginiaChampionship2026) | 2.02, 0.71, 1.61, 1.57, 1.59 |
+| 99 | [Ludvig Held](https://www.worldcubeassociation.org/persons/2023HELD02) | **0.71** | Sweden | [Solvermalm 2026](https://www.worldcubeassociation.org/competitions/Solvermalm2026) | 1.95, 1.52, 3.21, 0.71, 2.01 |
+| 100 | [Jack Hamilton](https://www.worldcubeassociation.org/persons/2023HAMI08) | **0.71** | United States | [Ohio State 2-4all 2026](https://www.worldcubeassociation.org/competitions/OhioState24all2026) | 0.71, 3.01, 2.21, 1.94, 2.65 |
 
 ### 2x2x2 Cube - Average
 

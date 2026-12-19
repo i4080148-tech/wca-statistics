@@ -6,7 +6,7 @@
       Both are exponentially weighted with α = 0.96 per solve, which emphasizes the last ~25 solves
       (about 5 averages, like the Moving average statistic). DNFs are left out of the spread; see Moving bad-solve rate for those.
       People with fewer than 25 completed solves are ignored. Lower is more consistent.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### 2x2x2 Cube
@@ -16,22 +16,22 @@
 | 1 | 10.9% | 0.87 | 8.02 | [Gavin Anthony McKamey](https://www.worldcubeassociation.org/persons/2022MCKA01) |
 | 2 | 11.2% | 0.60 | 5.32 | [Chenkai Shen (沈宸恺)](https://www.worldcubeassociation.org/persons/2018SHEN04) |
 | 3 | 11.7% | 0.72 | 6.20 | [Xiaoyang Huang (黄晓阳)](https://www.worldcubeassociation.org/persons/2018HUAN31) |
-| 4 | 12.1% | 0.74 | 6.12 | [Nengxun Lin](https://www.worldcubeassociation.org/persons/2026LINN02) |
-| 5 | 12.3% | 0.51 | 4.16 | [Ali İhsan Göçmez](https://www.worldcubeassociation.org/persons/2018GOCM01) |
-| 6 | 12.7% | 0.78 | 6.11 | [Tais Storm Andersen](https://www.worldcubeassociation.org/persons/2019ANDE13) |
-| 7 | 13.1% | 0.82 | 6.24 | [Luke Josten](https://www.worldcubeassociation.org/persons/2012JOST01) |
-| 8 | 13.2% | 1.23 | 9.31 | [Javier Agudelo](https://www.worldcubeassociation.org/persons/2011AGUD01) |
-| 9 | 13.3% | 0.83 | 6.27 | [Ben Iorio](https://www.worldcubeassociation.org/persons/2013IORI01) |
-| 10 | 13.3% | 0.84 | 6.34 | [Lewis Patterson](https://www.worldcubeassociation.org/persons/2018PATT01) |
-| 11 | 13.3% | 0.59 | 4.42 | [Nathanaël Honvou](https://www.worldcubeassociation.org/persons/2023HONV01) |
-| 12 | 13.4% | 0.75 | 5.61 | [Jure Vidmar](https://www.worldcubeassociation.org/persons/2012VIDM01) |
-| 13 | 13.4% | 0.84 | 6.24 | [Dreyvan Luna](https://www.worldcubeassociation.org/persons/2019LUNA05) |
-| 14 | 13.5% | 0.98 | 7.22 | [Yangqi Zhang (张扬奇)](https://www.worldcubeassociation.org/persons/2010ZHAN47) |
-| 15 | 13.5% | 0.60 | 4.46 | [Elliot King](https://www.worldcubeassociation.org/persons/2022KING12) |
-| 16 | 13.6% | 0.97 | 7.16 | [Dennis Loose](https://www.worldcubeassociation.org/persons/2009LOOS01) |
-| 17 | 13.8% | 1.00 | 7.26 | [Amaya BB McLagan](https://www.worldcubeassociation.org/persons/2024MCLA04) |
-| 18 | 13.9% | 0.81 | 5.82 | [Robert Picou](https://www.worldcubeassociation.org/persons/2022PICO03) |
-| 19 | 14.1% | 0.55 | 3.90 | [Jameson R. Sramek](https://www.worldcubeassociation.org/persons/2023SRAM01) |
+| 4 | 12.3% | 0.51 | 4.16 | [Ali İhsan Göçmez](https://www.worldcubeassociation.org/persons/2018GOCM01) |
+| 5 | 12.7% | 0.78 | 6.11 | [Tais Storm Andersen](https://www.worldcubeassociation.org/persons/2019ANDE13) |
+| 6 | 13.1% | 0.82 | 6.24 | [Luke Josten](https://www.worldcubeassociation.org/persons/2012JOST01) |
+| 7 | 13.2% | 1.23 | 9.31 | [Javier Agudelo](https://www.worldcubeassociation.org/persons/2011AGUD01) |
+| 8 | 13.3% | 0.83 | 6.27 | [Ben Iorio](https://www.worldcubeassociation.org/persons/2013IORI01) |
+| 9 | 13.3% | 0.84 | 6.34 | [Lewis Patterson](https://www.worldcubeassociation.org/persons/2018PATT01) |
+| 10 | 13.3% | 0.59 | 4.42 | [Nathanaël Honvou](https://www.worldcubeassociation.org/persons/2023HONV01) |
+| 11 | 13.4% | 0.75 | 5.61 | [Jure Vidmar](https://www.worldcubeassociation.org/persons/2012VIDM01) |
+| 12 | 13.4% | 0.84 | 6.24 | [Dreyvan Luna](https://www.worldcubeassociation.org/persons/2019LUNA05) |
+| 13 | 13.5% | 0.98 | 7.22 | [Yangqi Zhang (张扬奇)](https://www.worldcubeassociation.org/persons/2010ZHAN47) |
+| 14 | 13.5% | 0.60 | 4.46 | [Elliot King](https://www.worldcubeassociation.org/persons/2022KING12) |
+| 15 | 13.6% | 0.97 | 7.16 | [Dennis Loose](https://www.worldcubeassociation.org/persons/2009LOOS01) |
+| 16 | 13.8% | 1.00 | 7.26 | [Amaya BB McLagan](https://www.worldcubeassociation.org/persons/2024MCLA04) |
+| 17 | 13.9% | 0.81 | 5.82 | [Robert Picou](https://www.worldcubeassociation.org/persons/2022PICO03) |
+| 18 | 14.1% | 0.55 | 3.90 | [Jameson R. Sramek](https://www.worldcubeassociation.org/persons/2023SRAM01) |
+| 19 | 14.1% | 0.87 | 6.20 | [Nengxun Lin](https://www.worldcubeassociation.org/persons/2026LINN02) |
 | 20 | 14.2% | 0.83 | 5.88 | [Levente Arnóczki](https://www.worldcubeassociation.org/persons/2023ARNO09) |
 | 21 | 14.3% | 0.63 | 4.43 | [Andrew Song](https://www.worldcubeassociation.org/persons/2024SONG23) |
 | 22 | 14.4% | 1.16 | 8.07 | [Sam Stemp](https://www.worldcubeassociation.org/persons/2023STEM01) |
@@ -316,106 +316,106 @@
 | 301 | 18.0% | 1.16 | 6.47 | [Oscar Holzman-White](https://www.worldcubeassociation.org/persons/2023HOLZ01) |
 | 302 | 18.0% | 0.82 | 4.54 | [Xiaolong Yuan (袁晓龙)](https://www.worldcubeassociation.org/persons/2012YUAN03) |
 | 303 | 18.0% | 0.82 | 4.58 | [Edward Guthrie](https://www.worldcubeassociation.org/persons/2025GUTH01) |
-| 304 | 18.0% | 1.24 | 6.87 | [Antoni Ładyński](https://www.worldcubeassociation.org/persons/2018LADY02) |
-| 305 | 18.0% | 1.60 | 8.89 | [James McIntosh](https://www.worldcubeassociation.org/persons/2023MCIN06) |
-| 306 | 18.0% | 1.06 | 5.91 | [Arley Zárate Challapa](https://www.worldcubeassociation.org/persons/2017CHAL04) |
-| 307 | 18.0% | 1.17 | 6.50 | [Patrick Ferguson](https://www.worldcubeassociation.org/persons/2023FERG03) |
-| 308 | 18.0% | 0.88 | 4.89 | [Chenyu Zhang (张宸语)](https://www.worldcubeassociation.org/persons/2024ZHAN82) |
-| 309 | 18.0% | 1.07 | 5.94 | [Piotr Michał Padlewski](https://www.worldcubeassociation.org/persons/2008PADL01) |
-| 310 | 18.0% | 0.96 | 5.31 | [Lenny Bleu](https://www.worldcubeassociation.org/persons/2024BLEU02) |
-| 311 | 18.0% | 1.23 | 6.84 | [Pio Noah Arsenio](https://www.worldcubeassociation.org/persons/2016ARSE01) |
-| 312 | 18.0% | 1.43 | 7.94 | [Yi-Fu Chen (陳奕夫)](https://www.worldcubeassociation.org/persons/2023CHEN94) |
-| 313 | 18.0% | 1.20 | 6.68 | [Mara Oprea](https://www.worldcubeassociation.org/persons/2017OPRE02) |
-| 314 | 18.0% | 1.47 | 8.15 | [Chris Anderson](https://www.worldcubeassociation.org/persons/2011ANDE03) |
-| 315 | 18.0% | 1.03 | 5.69 | [Dvir Shahaf](https://www.worldcubeassociation.org/persons/2022SHAH47) |
-| 316 | 18.0% | 0.89 | 4.96 | [Lukas Veen](https://www.worldcubeassociation.org/persons/2023VEEN01) |
-| 317 | 18.1% | 0.68 | 3.76 | [Hirbod Razaghi (هیربد رزاقی)](https://www.worldcubeassociation.org/persons/2023RAZA01) |
-| 318 | 18.1% | 1.63 | 9.02 | [Pietro Rodini](https://www.worldcubeassociation.org/persons/2022RODI01) |
-| 319 | 18.1% | 1.41 | 7.79 | [Teo Zhi Long Russell](https://www.worldcubeassociation.org/persons/2024RUSS08) |
-| 320 | 18.1% | 0.98 | 5.44 | [Eli Rosay](https://www.worldcubeassociation.org/persons/2024ROSA02) |
-| 321 | 18.1% | 0.95 | 5.25 | [Sinéad Cleary](https://www.worldcubeassociation.org/persons/2019CLEA04) |
-| 322 | 18.1% | 0.88 | 4.88 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
-| 323 | 18.1% | 1.12 | 6.21 | [Thomas Christ](https://www.worldcubeassociation.org/persons/2025CHRI05) |
-| 324 | 18.1% | 0.77 | 4.24 | [Khalil Yshmael](https://www.worldcubeassociation.org/persons/2018YSHM01) |
-| 325 | 18.1% | 1.34 | 7.39 | [Shouheng Yin (尹守恒)](https://www.worldcubeassociation.org/persons/2019YINS02) |
-| 326 | 18.1% | 1.09 | 6.01 | [Reagan Hill](https://www.worldcubeassociation.org/persons/2018HILL01) |
-| 327 | 18.1% | 0.98 | 5.44 | [Aaron Ravi](https://www.worldcubeassociation.org/persons/2020RAVI01) |
-| 328 | 18.1% | 0.88 | 4.85 | [Trey Gephardt](https://www.worldcubeassociation.org/persons/2018GEPH01) |
-| 329 | 18.1% | 1.26 | 6.96 | [Emmett Milch](https://www.worldcubeassociation.org/persons/2025MILC01) |
-| 330 | 18.1% | 0.76 | 4.21 | [Seunghyun Song (송승현)](https://www.worldcubeassociation.org/persons/2024SONG09) |
-| 331 | 18.1% | 0.85 | 4.68 | [Keo Bahk-Pi](https://www.worldcubeassociation.org/persons/2023BAHK01) |
-| 332 | 18.1% | 1.14 | 6.27 | [Mauricio Ademar Carlos Avila](https://www.worldcubeassociation.org/persons/2014AVIL05) |
-| 333 | 18.1% | 1.01 | 5.59 | [James Maycey](https://www.worldcubeassociation.org/persons/2022MAYC01) |
-| 334 | 18.1% | 1.02 | 5.66 | [Jakub Łączkowski](https://www.worldcubeassociation.org/persons/2022LACZ01) |
-| 335 | 18.1% | 1.30 | 7.18 | [Jiaao Zhao (赵家傲)](https://www.worldcubeassociation.org/persons/2018ZHAO18) |
-| 336 | 18.1% | 0.97 | 5.35 | [Luis Angel Matlalcuatzi Perez](https://www.worldcubeassociation.org/persons/2016PERE01) |
-| 337 | 18.1% | 1.31 | 7.25 | [William Levio](https://www.worldcubeassociation.org/persons/2023LEVI03) |
-| 338 | 18.1% | 1.73 | 9.56 | [Pau Villén Hernandez](https://www.worldcubeassociation.org/persons/2023HERN82) |
-| 339 | 18.1% | 0.73 | 4.02 | [Zackery Philippi](https://www.worldcubeassociation.org/persons/2023PHIL11) |
-| 340 | 18.1% | 1.10 | 6.09 | [Seán Gatenby](https://www.worldcubeassociation.org/persons/2024GATE02) |
-| 341 | 18.1% | 0.84 | 4.64 | [Marco Lauxmann Granillo](https://www.worldcubeassociation.org/persons/2017GRAN10) |
-| 342 | 18.1% | 1.47 | 8.08 | [Sahil Marwaha](https://www.worldcubeassociation.org/persons/2015MARW01) |
-| 343 | 18.1% | 1.44 | 7.95 | [Donnacha Minford](https://www.worldcubeassociation.org/persons/2022MINF01) |
-| 344 | 18.2% | 1.05 | 5.77 | [Nicholas Markopoulos](https://www.worldcubeassociation.org/persons/2010MARK03) |
-| 345 | 18.2% | 1.10 | 6.06 | [Nox Clémenceau](https://www.worldcubeassociation.org/persons/2015CLEM03) |
-| 346 | 18.2% | 1.05 | 5.80 | [Austin Sears](https://www.worldcubeassociation.org/persons/2023SEAR02) |
-| 347 | 18.2% | 1.08 | 5.93 | [Yifeng Yuan (袁毅峰)](https://www.worldcubeassociation.org/persons/2013YUAN04) |
-| 348 | 18.2% | 1.17 | 6.42 | [Amanda Loh Yi Qian (罗俞茜)](https://www.worldcubeassociation.org/persons/2022QIAN04) |
-| 349 | 18.2% | 0.84 | 4.62 | [Lauren Nguyen](https://www.worldcubeassociation.org/persons/2017NGUY20) |
-| 350 | 18.2% | 2.09 | 11.51 | [Paulina Szpilowska](https://www.worldcubeassociation.org/persons/2013SZPI02) |
-| 351 | 18.2% | 0.99 | 5.43 | [Oscar Samusenko](https://www.worldcubeassociation.org/persons/2024SAMU03) |
-| 352 | 18.2% | 1.05 | 5.75 | [Uriy Goretov (Юрий Горетов)](https://www.worldcubeassociation.org/persons/2019GORE01) |
-| 353 | 18.2% | 1.09 | 5.97 | [George Templeton](https://www.worldcubeassociation.org/persons/2025TEMP01) |
-| 354 | 18.2% | 1.15 | 6.35 | [Nathaniel Swanson](https://www.worldcubeassociation.org/persons/2024SWAN04) |
-| 355 | 18.2% | 1.23 | 6.75 | [Rider Beunder](https://www.worldcubeassociation.org/persons/2022BEUN01) |
-| 356 | 18.2% | 0.93 | 5.12 | [Lê Hoàng Duy](https://www.worldcubeassociation.org/persons/2024DUYL01) |
-| 357 | 18.2% | 0.94 | 5.18 | [Caner Yigit](https://www.worldcubeassociation.org/persons/2024YIGI02) |
-| 358 | 18.2% | 1.12 | 6.15 | [Ege Emrul](https://www.worldcubeassociation.org/persons/2023EMRU01) |
-| 359 | 18.2% | 0.93 | 5.13 | [Yanfei Lu (卢彦菲)](https://www.worldcubeassociation.org/persons/2016LUYA03) |
-| 360 | 18.2% | 1.13 | 6.21 | [Aldo Ramírez Santoyo](https://www.worldcubeassociation.org/persons/2024SANT21) |
-| 361 | 18.2% | 0.84 | 4.61 | [Nur Shadiyah Auni Binti Abdullah](https://www.worldcubeassociation.org/persons/2023ABDU16) |
-| 362 | 18.2% | 1.11 | 6.09 | [Jacob Faulkner](https://www.worldcubeassociation.org/persons/2019FAUL01) |
-| 363 | 18.2% | 1.02 | 5.58 | [Piotr Stachurski](https://www.worldcubeassociation.org/persons/2018STAC06) |
-| 364 | 18.2% | 1.14 | 6.24 | [Yu-Ying Li (李昱穎)](https://www.worldcubeassociation.org/persons/2010LIYU02) |
-| 365 | 18.2% | 1.24 | 6.79 | [Muhammad Belva Ababil](https://www.worldcubeassociation.org/persons/2011ABAB01) |
-| 366 | 18.2% | 0.97 | 5.30 | [Antoine Bouffard](https://www.worldcubeassociation.org/persons/2023BOUF01) |
-| 367 | 18.2% | 1.10 | 6.06 | [Teodor Fodorean](https://www.worldcubeassociation.org/persons/2010FODO01) |
-| 368 | 18.2% | 1.63 | 8.94 | [Pia Brause](https://www.worldcubeassociation.org/persons/2023BRAU03) |
-| 369 | 18.2% | 0.95 | 5.18 | [Zhe Sun (孙喆)](https://www.worldcubeassociation.org/persons/2018SUNZ01) |
-| 370 | 18.2% | 1.48 | 8.12 | [Ethan Guantez](https://www.worldcubeassociation.org/persons/2023GUAN04) |
-| 371 | 18.2% | 0.91 | 4.99 | [Malek Altaouil](https://www.worldcubeassociation.org/persons/2019ALTA06) |
-| 372 | 18.2% | 1.51 | 8.30 | [Aidan Crawford](https://www.worldcubeassociation.org/persons/2017CRAW04) |
-| 373 | 18.2% | 0.87 | 4.74 | [Hayden Slaski](https://www.worldcubeassociation.org/persons/2023SLAS02) |
-| 374 | 18.2% | 1.08 | 5.90 | [Harvey Wood](https://www.worldcubeassociation.org/persons/2023WOOD08) |
-| 375 | 18.2% | 1.11 | 6.07 | [Antonio Đurić](https://www.worldcubeassociation.org/persons/2018DURI02) |
-| 376 | 18.3% | 1.12 | 6.13 | [Aarav Nair](https://www.worldcubeassociation.org/persons/2024NAIR11) |
-| 377 | 18.3% | 0.93 | 5.10 | [Kosei Tsuda](https://www.worldcubeassociation.org/persons/2022TSUD01) |
-| 378 | 18.3% | 0.91 | 4.99 | [Dillon McDonald](https://www.worldcubeassociation.org/persons/2019MCDO02) |
-| 379 | 18.3% | 0.94 | 5.14 | [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) |
-| 380 | 18.3% | 1.31 | 7.19 | [Ava Geraghty](https://www.worldcubeassociation.org/persons/2022GERA03) |
-| 381 | 18.3% | 1.15 | 6.32 | [Alec Jordan](https://www.worldcubeassociation.org/persons/2024JORD04) |
-| 382 | 18.3% | 1.25 | 6.86 | [Aviv Shaked](https://www.worldcubeassociation.org/persons/2024SHAK01) |
-| 383 | 18.3% | 0.63 | 3.47 | [Andro Gvaramadze](https://www.worldcubeassociation.org/persons/2018GVAR01) |
-| 384 | 18.3% | 1.29 | 7.06 | [Erwan Louërat](https://www.worldcubeassociation.org/persons/2012LOUE02) |
-| 385 | 18.3% | 0.83 | 4.53 | [Cheng Yang (楊誠)](https://www.worldcubeassociation.org/persons/2023YANG53) |
-| 386 | 18.3% | 0.99 | 5.42 | [Lion von Aspern](https://www.worldcubeassociation.org/persons/2024ASPE01) |
-| 387 | 18.3% | 1.19 | 6.51 | [Jeff Coscolluela](https://www.worldcubeassociation.org/persons/2018COSC01) |
-| 388 | 18.3% | 0.99 | 5.41 | [Bruhath Batla](https://www.worldcubeassociation.org/persons/2019BATL01) |
-| 389 | 18.3% | 0.81 | 4.45 | [Maggie Jordan](https://www.worldcubeassociation.org/persons/2013JORD01) |
-| 390 | 18.3% | 1.18 | 6.43 | [Daniel Charis Lumban Tobing](https://www.worldcubeassociation.org/persons/2023TOBI03) |
-| 391 | 18.3% | 1.09 | 5.94 | [Mingrui Qian (钱明睿)](https://www.worldcubeassociation.org/persons/2010QIAN04) |
-| 392 | 18.3% | 0.98 | 5.38 | [Brandon Flickinger](https://www.worldcubeassociation.org/persons/2017FLIC01) |
-| 393 | 18.3% | 1.44 | 7.85 | [Michael Staub](https://www.worldcubeassociation.org/persons/2014STAU01) |
-| 394 | 18.3% | 0.89 | 4.87 | [Minghao Chen (陈铭豪)](https://www.worldcubeassociation.org/persons/2009CHEN42) |
-| 395 | 18.3% | 1.25 | 6.80 | [Bálint Gróf](https://www.worldcubeassociation.org/persons/2016GROF01) |
-| 396 | 18.3% | 1.01 | 5.50 | [Mija Hladin Tržić](https://www.worldcubeassociation.org/persons/2026TRZI01) |
-| 397 | 18.3% | 1.59 | 8.66 | [Brenan Stump](https://www.worldcubeassociation.org/persons/2024STUM02) |
-| 398 | 18.3% | 0.99 | 5.38 | [Mihidu Warnakulasuriya Fernando](https://www.worldcubeassociation.org/persons/2023FERN26) |
-| 399 | 18.3% | 1.38 | 7.51 | [Luis Antony Xicohtencatl Gutierrez](https://www.worldcubeassociation.org/persons/2018GUTI06) |
-| 400 | 18.3% | 0.75 | 4.12 | [Anne Peterson](https://www.worldcubeassociation.org/persons/2023PETE28) |
-| 401 | 18.4% | 0.88 | 4.80 | [Jinyao Chen (陈今尧)](https://www.worldcubeassociation.org/persons/2015CHEN18) |
-| 402 | 18.4% | 1.23 | 6.68 | [Jannek Löber](https://www.worldcubeassociation.org/persons/2024LOBE01) |
-| 403 | 18.4% | 0.88 | 4.78 | [Morgan Ó Torna Evans](https://www.worldcubeassociation.org/persons/2025EVAN04) |
+| 304 | 18.0% | 0.86 | 4.79 | [Morgan Ó Torna Evans](https://www.worldcubeassociation.org/persons/2025EVAN04) |
+| 305 | 18.0% | 1.24 | 6.87 | [Antoni Ładyński](https://www.worldcubeassociation.org/persons/2018LADY02) |
+| 306 | 18.0% | 1.60 | 8.89 | [James McIntosh](https://www.worldcubeassociation.org/persons/2023MCIN06) |
+| 307 | 18.0% | 1.06 | 5.91 | [Arley Zárate Challapa](https://www.worldcubeassociation.org/persons/2017CHAL04) |
+| 308 | 18.0% | 1.17 | 6.50 | [Patrick Ferguson](https://www.worldcubeassociation.org/persons/2023FERG03) |
+| 309 | 18.0% | 0.88 | 4.89 | [Chenyu Zhang (张宸语)](https://www.worldcubeassociation.org/persons/2024ZHAN82) |
+| 310 | 18.0% | 1.07 | 5.94 | [Piotr Michał Padlewski](https://www.worldcubeassociation.org/persons/2008PADL01) |
+| 311 | 18.0% | 0.96 | 5.31 | [Lenny Bleu](https://www.worldcubeassociation.org/persons/2024BLEU02) |
+| 312 | 18.0% | 1.23 | 6.84 | [Pio Noah Arsenio](https://www.worldcubeassociation.org/persons/2016ARSE01) |
+| 313 | 18.0% | 1.43 | 7.94 | [Yi-Fu Chen (陳奕夫)](https://www.worldcubeassociation.org/persons/2023CHEN94) |
+| 314 | 18.0% | 1.20 | 6.68 | [Mara Oprea](https://www.worldcubeassociation.org/persons/2017OPRE02) |
+| 315 | 18.0% | 1.47 | 8.15 | [Chris Anderson](https://www.worldcubeassociation.org/persons/2011ANDE03) |
+| 316 | 18.0% | 1.03 | 5.69 | [Dvir Shahaf](https://www.worldcubeassociation.org/persons/2022SHAH47) |
+| 317 | 18.0% | 0.89 | 4.96 | [Lukas Veen](https://www.worldcubeassociation.org/persons/2023VEEN01) |
+| 318 | 18.1% | 0.68 | 3.76 | [Hirbod Razaghi (هیربد رزاقی)](https://www.worldcubeassociation.org/persons/2023RAZA01) |
+| 319 | 18.1% | 1.63 | 9.02 | [Pietro Rodini](https://www.worldcubeassociation.org/persons/2022RODI01) |
+| 320 | 18.1% | 1.41 | 7.79 | [Teo Zhi Long Russell](https://www.worldcubeassociation.org/persons/2024RUSS08) |
+| 321 | 18.1% | 0.98 | 5.44 | [Eli Rosay](https://www.worldcubeassociation.org/persons/2024ROSA02) |
+| 322 | 18.1% | 0.95 | 5.25 | [Sinéad Cleary](https://www.worldcubeassociation.org/persons/2019CLEA04) |
+| 323 | 18.1% | 0.88 | 4.88 | [Mateusz Kanarski](https://www.worldcubeassociation.org/persons/2017KANA04) |
+| 324 | 18.1% | 1.12 | 6.21 | [Thomas Christ](https://www.worldcubeassociation.org/persons/2025CHRI05) |
+| 325 | 18.1% | 0.77 | 4.24 | [Khalil Yshmael](https://www.worldcubeassociation.org/persons/2018YSHM01) |
+| 326 | 18.1% | 1.34 | 7.39 | [Shouheng Yin (尹守恒)](https://www.worldcubeassociation.org/persons/2019YINS02) |
+| 327 | 18.1% | 1.09 | 6.01 | [Reagan Hill](https://www.worldcubeassociation.org/persons/2018HILL01) |
+| 328 | 18.1% | 0.98 | 5.44 | [Aaron Ravi](https://www.worldcubeassociation.org/persons/2020RAVI01) |
+| 329 | 18.1% | 0.88 | 4.85 | [Trey Gephardt](https://www.worldcubeassociation.org/persons/2018GEPH01) |
+| 330 | 18.1% | 1.26 | 6.96 | [Emmett Milch](https://www.worldcubeassociation.org/persons/2025MILC01) |
+| 331 | 18.1% | 0.76 | 4.21 | [Seunghyun Song (송승현)](https://www.worldcubeassociation.org/persons/2024SONG09) |
+| 332 | 18.1% | 0.85 | 4.68 | [Keo Bahk-Pi](https://www.worldcubeassociation.org/persons/2023BAHK01) |
+| 333 | 18.1% | 1.14 | 6.27 | [Mauricio Ademar Carlos Avila](https://www.worldcubeassociation.org/persons/2014AVIL05) |
+| 334 | 18.1% | 1.01 | 5.59 | [James Maycey](https://www.worldcubeassociation.org/persons/2022MAYC01) |
+| 335 | 18.1% | 1.02 | 5.66 | [Jakub Łączkowski](https://www.worldcubeassociation.org/persons/2022LACZ01) |
+| 336 | 18.1% | 1.30 | 7.18 | [Jiaao Zhao (赵家傲)](https://www.worldcubeassociation.org/persons/2018ZHAO18) |
+| 337 | 18.1% | 0.97 | 5.35 | [Luis Angel Matlalcuatzi Perez](https://www.worldcubeassociation.org/persons/2016PERE01) |
+| 338 | 18.1% | 1.31 | 7.25 | [William Levio](https://www.worldcubeassociation.org/persons/2023LEVI03) |
+| 339 | 18.1% | 1.73 | 9.56 | [Pau Villén Hernandez](https://www.worldcubeassociation.org/persons/2023HERN82) |
+| 340 | 18.1% | 0.73 | 4.02 | [Zackery Philippi](https://www.worldcubeassociation.org/persons/2023PHIL11) |
+| 341 | 18.1% | 1.10 | 6.09 | [Seán Gatenby](https://www.worldcubeassociation.org/persons/2024GATE02) |
+| 342 | 18.1% | 0.84 | 4.64 | [Marco Lauxmann Granillo](https://www.worldcubeassociation.org/persons/2017GRAN10) |
+| 343 | 18.1% | 1.47 | 8.08 | [Sahil Marwaha](https://www.worldcubeassociation.org/persons/2015MARW01) |
+| 344 | 18.1% | 1.44 | 7.95 | [Donnacha Minford](https://www.worldcubeassociation.org/persons/2022MINF01) |
+| 345 | 18.2% | 1.05 | 5.77 | [Nicholas Markopoulos](https://www.worldcubeassociation.org/persons/2010MARK03) |
+| 346 | 18.2% | 1.10 | 6.06 | [Nox Clémenceau](https://www.worldcubeassociation.org/persons/2015CLEM03) |
+| 347 | 18.2% | 1.05 | 5.80 | [Austin Sears](https://www.worldcubeassociation.org/persons/2023SEAR02) |
+| 348 | 18.2% | 1.08 | 5.93 | [Yifeng Yuan (袁毅峰)](https://www.worldcubeassociation.org/persons/2013YUAN04) |
+| 349 | 18.2% | 1.17 | 6.42 | [Amanda Loh Yi Qian (罗俞茜)](https://www.worldcubeassociation.org/persons/2022QIAN04) |
+| 350 | 18.2% | 0.84 | 4.62 | [Lauren Nguyen](https://www.worldcubeassociation.org/persons/2017NGUY20) |
+| 351 | 18.2% | 2.09 | 11.51 | [Paulina Szpilowska](https://www.worldcubeassociation.org/persons/2013SZPI02) |
+| 352 | 18.2% | 0.99 | 5.43 | [Oscar Samusenko](https://www.worldcubeassociation.org/persons/2024SAMU03) |
+| 353 | 18.2% | 1.05 | 5.75 | [Uriy Goretov (Юрий Горетов)](https://www.worldcubeassociation.org/persons/2019GORE01) |
+| 354 | 18.2% | 1.09 | 5.97 | [George Templeton](https://www.worldcubeassociation.org/persons/2025TEMP01) |
+| 355 | 18.2% | 1.15 | 6.35 | [Nathaniel Swanson](https://www.worldcubeassociation.org/persons/2024SWAN04) |
+| 356 | 18.2% | 1.23 | 6.75 | [Rider Beunder](https://www.worldcubeassociation.org/persons/2022BEUN01) |
+| 357 | 18.2% | 0.93 | 5.12 | [Lê Hoàng Duy](https://www.worldcubeassociation.org/persons/2024DUYL01) |
+| 358 | 18.2% | 0.94 | 5.18 | [Caner Yigit](https://www.worldcubeassociation.org/persons/2024YIGI02) |
+| 359 | 18.2% | 1.12 | 6.15 | [Ege Emrul](https://www.worldcubeassociation.org/persons/2023EMRU01) |
+| 360 | 18.2% | 0.93 | 5.13 | [Yanfei Lu (卢彦菲)](https://www.worldcubeassociation.org/persons/2016LUYA03) |
+| 361 | 18.2% | 1.13 | 6.21 | [Aldo Ramírez Santoyo](https://www.worldcubeassociation.org/persons/2024SANT21) |
+| 362 | 18.2% | 0.84 | 4.61 | [Nur Shadiyah Auni Binti Abdullah](https://www.worldcubeassociation.org/persons/2023ABDU16) |
+| 363 | 18.2% | 1.11 | 6.09 | [Jacob Faulkner](https://www.worldcubeassociation.org/persons/2019FAUL01) |
+| 364 | 18.2% | 1.02 | 5.58 | [Piotr Stachurski](https://www.worldcubeassociation.org/persons/2018STAC06) |
+| 365 | 18.2% | 1.14 | 6.24 | [Yu-Ying Li (李昱穎)](https://www.worldcubeassociation.org/persons/2010LIYU02) |
+| 366 | 18.2% | 1.24 | 6.79 | [Muhammad Belva Ababil](https://www.worldcubeassociation.org/persons/2011ABAB01) |
+| 367 | 18.2% | 0.97 | 5.30 | [Antoine Bouffard](https://www.worldcubeassociation.org/persons/2023BOUF01) |
+| 368 | 18.2% | 1.10 | 6.06 | [Teodor Fodorean](https://www.worldcubeassociation.org/persons/2010FODO01) |
+| 369 | 18.2% | 1.63 | 8.94 | [Pia Brause](https://www.worldcubeassociation.org/persons/2023BRAU03) |
+| 370 | 18.2% | 0.95 | 5.18 | [Zhe Sun (孙喆)](https://www.worldcubeassociation.org/persons/2018SUNZ01) |
+| 371 | 18.2% | 1.48 | 8.12 | [Ethan Guantez](https://www.worldcubeassociation.org/persons/2023GUAN04) |
+| 372 | 18.2% | 0.91 | 4.99 | [Malek Altaouil](https://www.worldcubeassociation.org/persons/2019ALTA06) |
+| 373 | 18.2% | 1.51 | 8.30 | [Aidan Crawford](https://www.worldcubeassociation.org/persons/2017CRAW04) |
+| 374 | 18.2% | 0.87 | 4.74 | [Hayden Slaski](https://www.worldcubeassociation.org/persons/2023SLAS02) |
+| 375 | 18.2% | 1.08 | 5.90 | [Harvey Wood](https://www.worldcubeassociation.org/persons/2023WOOD08) |
+| 376 | 18.2% | 1.11 | 6.07 | [Antonio Đurić](https://www.worldcubeassociation.org/persons/2018DURI02) |
+| 377 | 18.3% | 1.12 | 6.13 | [Aarav Nair](https://www.worldcubeassociation.org/persons/2024NAIR11) |
+| 378 | 18.3% | 0.93 | 5.10 | [Kosei Tsuda](https://www.worldcubeassociation.org/persons/2022TSUD01) |
+| 379 | 18.3% | 0.91 | 4.99 | [Dillon McDonald](https://www.worldcubeassociation.org/persons/2019MCDO02) |
+| 380 | 18.3% | 0.94 | 5.14 | [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) |
+| 381 | 18.3% | 1.31 | 7.19 | [Ava Geraghty](https://www.worldcubeassociation.org/persons/2022GERA03) |
+| 382 | 18.3% | 1.15 | 6.32 | [Alec Jordan](https://www.worldcubeassociation.org/persons/2024JORD04) |
+| 383 | 18.3% | 1.25 | 6.86 | [Aviv Shaked](https://www.worldcubeassociation.org/persons/2024SHAK01) |
+| 384 | 18.3% | 0.63 | 3.47 | [Andro Gvaramadze](https://www.worldcubeassociation.org/persons/2018GVAR01) |
+| 385 | 18.3% | 1.29 | 7.06 | [Erwan Louërat](https://www.worldcubeassociation.org/persons/2012LOUE02) |
+| 386 | 18.3% | 0.83 | 4.53 | [Cheng Yang (楊誠)](https://www.worldcubeassociation.org/persons/2023YANG53) |
+| 387 | 18.3% | 0.99 | 5.42 | [Lion von Aspern](https://www.worldcubeassociation.org/persons/2024ASPE01) |
+| 388 | 18.3% | 1.19 | 6.51 | [Jeff Coscolluela](https://www.worldcubeassociation.org/persons/2018COSC01) |
+| 389 | 18.3% | 0.99 | 5.41 | [Bruhath Batla](https://www.worldcubeassociation.org/persons/2019BATL01) |
+| 390 | 18.3% | 0.81 | 4.45 | [Maggie Jordan](https://www.worldcubeassociation.org/persons/2013JORD01) |
+| 391 | 18.3% | 1.18 | 6.43 | [Daniel Charis Lumban Tobing](https://www.worldcubeassociation.org/persons/2023TOBI03) |
+| 392 | 18.3% | 1.09 | 5.94 | [Mingrui Qian (钱明睿)](https://www.worldcubeassociation.org/persons/2010QIAN04) |
+| 393 | 18.3% | 0.98 | 5.38 | [Brandon Flickinger](https://www.worldcubeassociation.org/persons/2017FLIC01) |
+| 394 | 18.3% | 1.44 | 7.85 | [Michael Staub](https://www.worldcubeassociation.org/persons/2014STAU01) |
+| 395 | 18.3% | 0.89 | 4.87 | [Minghao Chen (陈铭豪)](https://www.worldcubeassociation.org/persons/2009CHEN42) |
+| 396 | 18.3% | 1.25 | 6.80 | [Bálint Gróf](https://www.worldcubeassociation.org/persons/2016GROF01) |
+| 397 | 18.3% | 1.01 | 5.50 | [Mija Hladin Tržić](https://www.worldcubeassociation.org/persons/2026TRZI01) |
+| 398 | 18.3% | 1.59 | 8.66 | [Brenan Stump](https://www.worldcubeassociation.org/persons/2024STUM02) |
+| 399 | 18.3% | 0.99 | 5.38 | [Mihidu Warnakulasuriya Fernando](https://www.worldcubeassociation.org/persons/2023FERN26) |
+| 400 | 18.3% | 1.38 | 7.51 | [Luis Antony Xicohtencatl Gutierrez](https://www.worldcubeassociation.org/persons/2018GUTI06) |
+| 401 | 18.3% | 0.75 | 4.12 | [Anne Peterson](https://www.worldcubeassociation.org/persons/2023PETE28) |
+| 402 | 18.4% | 0.88 | 4.80 | [Jinyao Chen (陈今尧)](https://www.worldcubeassociation.org/persons/2015CHEN18) |
+| 403 | 18.4% | 1.23 | 6.68 | [Jannek Löber](https://www.worldcubeassociation.org/persons/2024LOBE01) |
 | 404 | 18.4% | 0.94 | 5.12 | [Lee Tae-Sub (이태섭)](https://www.worldcubeassociation.org/persons/2010TAES01) |
 | 405 | 18.4% | 1.16 | 6.33 | [Victor Manuel Carranza Yactayo](https://www.worldcubeassociation.org/persons/2014YACT01) |
 | 406 | 18.4% | 1.18 | 6.45 | [Jairo Andres Gutierrez](https://www.worldcubeassociation.org/persons/2012GUTI02) |

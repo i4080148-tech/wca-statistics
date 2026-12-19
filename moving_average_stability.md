@@ -5,7 +5,7 @@
       the same weighting as the Moving average statistic (emphasizes the last ~5 averages).
       Low CV means the person gets about the same average every round; high CV means big swings.
       People with fewer than 5 averages are ignored. Lower is more stable.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### 2x2x2 Cube
@@ -70,59 +70,59 @@
 | 56 | 3.8% | 0.24 | 6.21 | [Brett Kaplan](https://www.worldcubeassociation.org/persons/2015KAPL01) |
 | 57 | 3.8% | 0.22 | 5.68 | [Bence Deme](https://www.worldcubeassociation.org/persons/2019DEME03) |
 | 58 | 3.8% | 0.35 | 9.15 | [Petr Sukhodoev (Петр Суходоев)](https://www.worldcubeassociation.org/persons/2018SUKH01) |
-| 59 | 3.9% | 0.27 | 7.11 | [Bhargav Sriram Raju Suraparaju](https://www.worldcubeassociation.org/persons/2026SURA02) |
-| 60 | 3.9% | 0.34 | 8.66 | [Sergey Trofimov](https://www.worldcubeassociation.org/persons/2017TROF01) |
-| 61 | 3.9% | 0.21 | 5.48 | [Sichuan Lu (陆思川)](https://www.worldcubeassociation.org/persons/2017LUSI01) |
-| 62 | 3.9% | 0.23 | 5.79 | [Thotsaphone Viengviseth](https://www.worldcubeassociation.org/persons/2024VIEN01) |
-| 63 | 3.9% | 0.20 | 5.06 | [Yaroslav Yasynytskyi (Ярослав Ясиницький)](https://www.worldcubeassociation.org/persons/2017YASI04) |
-| 64 | 3.9% | 0.62 | 15.78 | [Jeremy Kim](https://www.worldcubeassociation.org/persons/2024KIMJ10) |
-| 65 | 3.9% | 0.30 | 7.52 | [Anuj Singh Negi](https://www.worldcubeassociation.org/persons/2018NEGI01) |
-| 66 | 3.9% | 0.20 | 5.15 | [Veikko Kauhanen](https://www.worldcubeassociation.org/persons/2019KAUH01) |
-| 67 | 4.0% | 0.30 | 7.71 | [Samuel Pursell](https://www.worldcubeassociation.org/persons/2024PURS02) |
-| 68 | 4.0% | 0.32 | 7.99 | [Haylon Feliz Checo](https://www.worldcubeassociation.org/persons/2018CHEC02) |
-| 69 | 4.0% | 0.17 | 4.35 | [Elvin Bartolo](https://www.worldcubeassociation.org/persons/2016BART06) |
-| 70 | 4.0% | 0.25 | 6.24 | [Evan Chan](https://www.worldcubeassociation.org/persons/2023CHAN43) |
-| 71 | 4.0% | 0.41 | 10.30 | [Oliver Kivi](https://www.worldcubeassociation.org/persons/2025KIVI02) |
-| 72 | 4.0% | 0.16 | 3.91 | [Kaden Weller](https://www.worldcubeassociation.org/persons/2024WELL07) |
-| 73 | 4.0% | 0.21 | 5.23 | [Austin Xu](https://www.worldcubeassociation.org/persons/2022XUAU01) |
-| 74 | 4.0% | 0.21 | 5.15 | [Mark Zhang](https://www.worldcubeassociation.org/persons/2025ZHAN17) |
-| 75 | 4.0% | 0.36 | 9.09 | [Jason Ink](https://www.worldcubeassociation.org/persons/2010INKJ01) |
-| 76 | 4.0% | 0.28 | 6.95 | [Holden Tryon](https://www.worldcubeassociation.org/persons/2024TRYO01) |
-| 77 | 4.0% | 0.26 | 6.34 | [Joshua David le Roux](https://www.worldcubeassociation.org/persons/2022ROUX02) |
-| 78 | 4.0% | 0.25 | 6.08 | [Sam Moons](https://www.worldcubeassociation.org/persons/2023MOON10) |
-| 79 | 4.0% | 0.22 | 5.32 | [Zongqi Liu (刘宗奇)](https://www.worldcubeassociation.org/persons/2019LIUZ03) |
-| 80 | 4.1% | 0.28 | 6.73 | [Enson Lin](https://www.worldcubeassociation.org/persons/2022LINE03) |
-| 81 | 4.1% | 0.16 | 3.94 | [Weston Alford](https://www.worldcubeassociation.org/persons/2023ALFO05) |
-| 82 | 4.1% | 0.31 | 7.68 | [Kai-Ting Yan (顏愷廷)](https://www.worldcubeassociation.org/persons/2020YANK01) |
-| 83 | 4.1% | 0.25 | 6.05 | [Landon Imig](https://www.worldcubeassociation.org/persons/2022IMIG01) |
-| 84 | 4.1% | 0.17 | 4.06 | [Jason Harley](https://www.worldcubeassociation.org/persons/2016HARL01) |
-| 85 | 4.1% | 0.25 | 5.95 | [Bence Tóth](https://www.worldcubeassociation.org/persons/2016TOTH02) |
-| 86 | 4.1% | 0.15 | 3.74 | [Ronan Drost](https://www.worldcubeassociation.org/persons/2022DROS01) |
-| 87 | 4.1% | 0.22 | 5.23 | [Nguyễn Minh Tuấn](https://www.worldcubeassociation.org/persons/2026TUAN03) |
-| 88 | 4.2% | 0.21 | 4.97 | [Buğra Karaca](https://www.worldcubeassociation.org/persons/2025KARA11) |
-| 89 | 4.2% | 0.15 | 3.70 | [Ricardo Magno Santos Medeiros](https://www.worldcubeassociation.org/persons/2017MEDE01) |
-| 90 | 4.2% | 0.26 | 6.16 | [Mauricio Ademar Carlos Avila](https://www.worldcubeassociation.org/persons/2014AVIL05) |
-| 91 | 4.2% | 0.22 | 5.31 | [Moritz Pirer](https://www.worldcubeassociation.org/persons/2019PIRE01) |
-| 92 | 4.2% | 0.24 | 5.76 | [Hsuan Chang (張璿)](https://www.worldcubeassociation.org/persons/2008CHAN09) |
-| 93 | 4.2% | 0.27 | 6.29 | [Ian Dutt](https://www.worldcubeassociation.org/persons/2018DUTT04) |
-| 94 | 4.2% | 0.19 | 4.47 | [Esedullah Ragimov](https://www.worldcubeassociation.org/persons/2017RAGI01) |
-| 95 | 4.2% | 0.25 | 5.90 | [Fahiyeen Dewan](https://www.worldcubeassociation.org/persons/2018DEWA01) |
-| 96 | 4.3% | 0.39 | 9.15 | [Luis Olmo Krawczyk](https://www.worldcubeassociation.org/persons/2025KRAW02) |
-| 97 | 4.3% | 0.31 | 7.40 | [Mingkang Guo (郭名康)](https://www.worldcubeassociation.org/persons/2013GUOM02) |
-| 98 | 4.3% | 0.31 | 7.21 | [Olamgir Xusanov](https://www.worldcubeassociation.org/persons/2022XUSA01) |
-| 99 | 4.3% | 0.29 | 6.89 | [Gabriel Scoarnec Cattan](https://www.worldcubeassociation.org/persons/2024CATT03) |
-| 100 | 4.3% | 0.23 | 5.37 | [Mengxiao Tang (唐孟骁)](https://www.worldcubeassociation.org/persons/2013TANG09) |
-| 101 | 4.3% | 0.26 | 5.97 | [George Templeton](https://www.worldcubeassociation.org/persons/2025TEMP01) |
-| 102 | 4.3% | 0.19 | 4.41 | [Jack Jamieson](https://www.worldcubeassociation.org/persons/2022JAMI06) |
-| 103 | 4.3% | 0.31 | 7.33 | [Kerry Limmer](https://www.worldcubeassociation.org/persons/2022LIMM02) |
-| 104 | 4.3% | 0.27 | 6.20 | [Emilia Nilsson](https://www.worldcubeassociation.org/persons/2021NILS01) |
-| 105 | 4.3% | 0.29 | 6.65 | [Muhammad Belva Ababil](https://www.worldcubeassociation.org/persons/2011ABAB01) |
-| 106 | 4.3% | 0.22 | 5.13 | [Joel Martin](https://www.worldcubeassociation.org/persons/2016MART46) |
-| 107 | 4.3% | 0.30 | 6.98 | [Adam Martinez](https://www.worldcubeassociation.org/persons/2026MART11) |
-| 108 | 4.3% | 0.25 | 5.79 | [Benjamin Sun-Geun Lim](https://www.worldcubeassociation.org/persons/2023LIMB01) |
-| 109 | 4.3% | 0.30 | 6.94 | [Aaron Paine](https://www.worldcubeassociation.org/persons/2025PAIN01) |
-| 110 | 4.3% | 0.33 | 7.70 | [Yoav Stern](https://www.worldcubeassociation.org/persons/2014STER02) |
-| 111 | 4.4% | 0.26 | 6.04 | [Nengxun Lin](https://www.worldcubeassociation.org/persons/2026LINN02) |
+| 59 | 3.8% | 0.23 | 6.07 | [Nengxun Lin](https://www.worldcubeassociation.org/persons/2026LINN02) |
+| 60 | 3.9% | 0.27 | 7.11 | [Bhargav Sriram Raju Suraparaju](https://www.worldcubeassociation.org/persons/2026SURA02) |
+| 61 | 3.9% | 0.34 | 8.66 | [Sergey Trofimov](https://www.worldcubeassociation.org/persons/2017TROF01) |
+| 62 | 3.9% | 0.21 | 5.48 | [Sichuan Lu (陆思川)](https://www.worldcubeassociation.org/persons/2017LUSI01) |
+| 63 | 3.9% | 0.23 | 5.79 | [Thotsaphone Viengviseth](https://www.worldcubeassociation.org/persons/2024VIEN01) |
+| 64 | 3.9% | 0.20 | 5.06 | [Yaroslav Yasynytskyi (Ярослав Ясиницький)](https://www.worldcubeassociation.org/persons/2017YASI04) |
+| 65 | 3.9% | 0.62 | 15.78 | [Jeremy Kim](https://www.worldcubeassociation.org/persons/2024KIMJ10) |
+| 66 | 3.9% | 0.30 | 7.52 | [Anuj Singh Negi](https://www.worldcubeassociation.org/persons/2018NEGI01) |
+| 67 | 3.9% | 0.20 | 5.15 | [Veikko Kauhanen](https://www.worldcubeassociation.org/persons/2019KAUH01) |
+| 68 | 4.0% | 0.30 | 7.71 | [Samuel Pursell](https://www.worldcubeassociation.org/persons/2024PURS02) |
+| 69 | 4.0% | 0.32 | 7.99 | [Haylon Feliz Checo](https://www.worldcubeassociation.org/persons/2018CHEC02) |
+| 70 | 4.0% | 0.17 | 4.35 | [Elvin Bartolo](https://www.worldcubeassociation.org/persons/2016BART06) |
+| 71 | 4.0% | 0.25 | 6.24 | [Evan Chan](https://www.worldcubeassociation.org/persons/2023CHAN43) |
+| 72 | 4.0% | 0.41 | 10.30 | [Oliver Kivi](https://www.worldcubeassociation.org/persons/2025KIVI02) |
+| 73 | 4.0% | 0.16 | 3.91 | [Kaden Weller](https://www.worldcubeassociation.org/persons/2024WELL07) |
+| 74 | 4.0% | 0.21 | 5.23 | [Austin Xu](https://www.worldcubeassociation.org/persons/2022XUAU01) |
+| 75 | 4.0% | 0.21 | 5.15 | [Mark Zhang](https://www.worldcubeassociation.org/persons/2025ZHAN17) |
+| 76 | 4.0% | 0.36 | 9.09 | [Jason Ink](https://www.worldcubeassociation.org/persons/2010INKJ01) |
+| 77 | 4.0% | 0.28 | 6.95 | [Holden Tryon](https://www.worldcubeassociation.org/persons/2024TRYO01) |
+| 78 | 4.0% | 0.26 | 6.34 | [Joshua David le Roux](https://www.worldcubeassociation.org/persons/2022ROUX02) |
+| 79 | 4.0% | 0.25 | 6.08 | [Sam Moons](https://www.worldcubeassociation.org/persons/2023MOON10) |
+| 80 | 4.0% | 0.22 | 5.32 | [Zongqi Liu (刘宗奇)](https://www.worldcubeassociation.org/persons/2019LIUZ03) |
+| 81 | 4.1% | 0.28 | 6.73 | [Enson Lin](https://www.worldcubeassociation.org/persons/2022LINE03) |
+| 82 | 4.1% | 0.16 | 3.94 | [Weston Alford](https://www.worldcubeassociation.org/persons/2023ALFO05) |
+| 83 | 4.1% | 0.31 | 7.68 | [Kai-Ting Yan (顏愷廷)](https://www.worldcubeassociation.org/persons/2020YANK01) |
+| 84 | 4.1% | 0.25 | 6.05 | [Landon Imig](https://www.worldcubeassociation.org/persons/2022IMIG01) |
+| 85 | 4.1% | 0.17 | 4.06 | [Jason Harley](https://www.worldcubeassociation.org/persons/2016HARL01) |
+| 86 | 4.1% | 0.25 | 5.95 | [Bence Tóth](https://www.worldcubeassociation.org/persons/2016TOTH02) |
+| 87 | 4.1% | 0.15 | 3.74 | [Ronan Drost](https://www.worldcubeassociation.org/persons/2022DROS01) |
+| 88 | 4.1% | 0.22 | 5.23 | [Nguyễn Minh Tuấn](https://www.worldcubeassociation.org/persons/2026TUAN03) |
+| 89 | 4.2% | 0.21 | 4.97 | [Buğra Karaca](https://www.worldcubeassociation.org/persons/2025KARA11) |
+| 90 | 4.2% | 0.15 | 3.70 | [Ricardo Magno Santos Medeiros](https://www.worldcubeassociation.org/persons/2017MEDE01) |
+| 91 | 4.2% | 0.26 | 6.16 | [Mauricio Ademar Carlos Avila](https://www.worldcubeassociation.org/persons/2014AVIL05) |
+| 92 | 4.2% | 0.22 | 5.31 | [Moritz Pirer](https://www.worldcubeassociation.org/persons/2019PIRE01) |
+| 93 | 4.2% | 0.24 | 5.76 | [Hsuan Chang (張璿)](https://www.worldcubeassociation.org/persons/2008CHAN09) |
+| 94 | 4.2% | 0.27 | 6.29 | [Ian Dutt](https://www.worldcubeassociation.org/persons/2018DUTT04) |
+| 95 | 4.2% | 0.19 | 4.47 | [Esedullah Ragimov](https://www.worldcubeassociation.org/persons/2017RAGI01) |
+| 96 | 4.2% | 0.25 | 5.90 | [Fahiyeen Dewan](https://www.worldcubeassociation.org/persons/2018DEWA01) |
+| 97 | 4.3% | 0.39 | 9.15 | [Luis Olmo Krawczyk](https://www.worldcubeassociation.org/persons/2025KRAW02) |
+| 98 | 4.3% | 0.31 | 7.40 | [Mingkang Guo (郭名康)](https://www.worldcubeassociation.org/persons/2013GUOM02) |
+| 99 | 4.3% | 0.31 | 7.21 | [Olamgir Xusanov](https://www.worldcubeassociation.org/persons/2022XUSA01) |
+| 100 | 4.3% | 0.29 | 6.89 | [Gabriel Scoarnec Cattan](https://www.worldcubeassociation.org/persons/2024CATT03) |
+| 101 | 4.3% | 0.23 | 5.37 | [Mengxiao Tang (唐孟骁)](https://www.worldcubeassociation.org/persons/2013TANG09) |
+| 102 | 4.3% | 0.26 | 5.97 | [George Templeton](https://www.worldcubeassociation.org/persons/2025TEMP01) |
+| 103 | 4.3% | 0.19 | 4.41 | [Jack Jamieson](https://www.worldcubeassociation.org/persons/2022JAMI06) |
+| 104 | 4.3% | 0.31 | 7.33 | [Kerry Limmer](https://www.worldcubeassociation.org/persons/2022LIMM02) |
+| 105 | 4.3% | 0.27 | 6.20 | [Emilia Nilsson](https://www.worldcubeassociation.org/persons/2021NILS01) |
+| 106 | 4.3% | 0.29 | 6.65 | [Muhammad Belva Ababil](https://www.worldcubeassociation.org/persons/2011ABAB01) |
+| 107 | 4.3% | 0.22 | 5.13 | [Joel Martin](https://www.worldcubeassociation.org/persons/2016MART46) |
+| 108 | 4.3% | 0.30 | 6.98 | [Adam Martinez](https://www.worldcubeassociation.org/persons/2026MART11) |
+| 109 | 4.3% | 0.25 | 5.79 | [Benjamin Sun-Geun Lim](https://www.worldcubeassociation.org/persons/2023LIMB01) |
+| 110 | 4.3% | 0.30 | 6.94 | [Aaron Paine](https://www.worldcubeassociation.org/persons/2025PAIN01) |
+| 111 | 4.3% | 0.33 | 7.70 | [Yoav Stern](https://www.worldcubeassociation.org/persons/2014STER02) |
 | 112 | 4.4% | 0.29 | 6.75 | [Sudhin Saha](https://www.worldcubeassociation.org/persons/2022SAHA04) |
 | 113 | 4.4% | 0.34 | 7.75 | [Sriram Marthineni](https://www.worldcubeassociation.org/persons/2022MART23) |
 | 114 | 4.4% | 0.27 | 6.23 | [José Alejandro Farfán Romero](https://www.worldcubeassociation.org/persons/2021ROME01) |
