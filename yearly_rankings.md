@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 23 December 2026*
+*Updated on 24 December 2026*
 
 
 ### 2x2x2 Cube - Single
@@ -133,19 +133,19 @@
 | 18 | [Daniel Robinson](https://www.worldcubeassociation.org/persons/2023ROBI10) | **1.07** | United Kingdom | [Stevenage May 2026](https://www.worldcubeassociation.org/competitions/StevenageMay2026) | 2.95, 0.99, 0.86, 1.27, 0.95 |
 | 19 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **1.08** | Poland | [Drammen Open 2026](https://www.worldcubeassociation.org/competitions/DrammenOpen2026) | 1.17, 1.22, 0.75, 0.84, 2.82 |
 | 20 | [Ethan Zhuang](https://www.worldcubeassociation.org/persons/2018ZHUA10) | **1.09** | United States | [Quabbin Spring 2026](https://www.worldcubeassociation.org/competitions/QuabbinSpring2026) | 3.07, 0.66, 1.12, 1.09, 1.06 |
-| 21 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | **1.10** | Poland | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 0.90, 1.11, 1.30, 1.77, 0.76 |
-| 22 | [Twan Wieringa](https://www.worldcubeassociation.org/persons/2023WIER01) | **1.10** | Netherlands | [Breda Open 2026](https://www.worldcubeassociation.org/competitions/BredaOpen2026) | 1.12, 2.21, 1.04, 1.15, 0.94 |
-| 23 | [Max Tully](https://www.worldcubeassociation.org/persons/2023TULL04) | **1.11** | United Kingdom | [Kewbz UK Championship 2026](https://www.worldcubeassociation.org/competitions/KewbzUKChampionship2026) | 0.89, 0.92, 1.29, 1.11, 1.53 |
-| 24 | [Ruben Norén Gustafsson](https://www.worldcubeassociation.org/persons/2024GUST01) | **1.11** | Sweden | [Nuntorp Open 2026](https://www.worldcubeassociation.org/competitions/NuntorpOpen2026) | 0.86, 1.30, 0.94, 1.84, 1.10 |
-| 25 | [Newken Nguyen (นิวเคน เหงียน)](https://www.worldcubeassociation.org/persons/2020NGUY04) | **1.12** | Canada | [Phitsanulok Big & Sides 2026](https://www.worldcubeassociation.org/competitions/PhitsanulokBigSides2026) | 0.74, 0.99, DNF, 0.75, 1.63 |
-| 26 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) | **1.13** | United States | [Ohio State Madness 2026](https://www.worldcubeassociation.org/competitions/OhioStateMadness2026) | 1.05, 0.96, 1.37, 0.60, 1.40 |
-| 27 | [Yuki Gao](https://www.worldcubeassociation.org/persons/2019GAOY01) | **1.13** | China | [GAN New Zealand Nationals 2026](https://www.worldcubeassociation.org/competitions/NewZealandNationals2026) | 1.00, 1.50, 1.26, 1.09, 1.04 |
-| 28 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | **1.13** | Poland | [Warm Up Niepołomice 2026](https://www.worldcubeassociation.org/competitions/WarmUpNiepolomice2026) | 0.65, 0.95, 1.40, 1.10, 1.34 |
-| 29 | [Yanbo Liu (刘彦博)](https://www.worldcubeassociation.org/persons/2023LIUY14) | **1.13** | China | [Liuzhou Open 2026](https://www.worldcubeassociation.org/competitions/LiuzhouOpen2026) | 1.05, 1.20, 1.15, 1.44, 0.95 |
-| 30 | [Alexey Tsvetkov](https://www.worldcubeassociation.org/persons/2017TSVE02) | **1.14** | Russia | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 1.19, 1.20, 1.03, 3.09, 0.98 |
-| 31 | [Rowan Stough](https://www.worldcubeassociation.org/persons/2022STOU01) | **1.15** | United States | [Sowega Solving 2026](https://www.worldcubeassociation.org/competitions/SowegaSolving2026) | 1.22, 1.36, 1.16, 0.95, 1.07 |
-| 32 | [Connor Johnson](https://www.worldcubeassociation.org/persons/2022JOHN14) | **1.16** | New Zealand | [Christchurch Winter 2026](https://www.worldcubeassociation.org/competitions/ChristchurchWinter2026) | 1.49, 0.84, 1.16, 0.75, 2.33 |
-| 33 | [Tian Xia (夏天)](https://www.worldcubeassociation.org/persons/2023XIAT01) | **1.16** | China | [Xi'an Summer 2026](https://www.worldcubeassociation.org/competitions/XianSummer2026) | 1.29, 1.08, 0.92, 1.23, 1.18 |
+| 21 | [Tian Xia (夏天)](https://www.worldcubeassociation.org/persons/2023XIAT01) | **1.09** | China | [Dongguan Decade 2026](https://www.worldcubeassociation.org/competitions/DongguanDecade2026) | 1.21, 1.03, 1.32, 1.02, 1.02 |
+| 22 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | **1.10** | Poland | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 0.90, 1.11, 1.30, 1.77, 0.76 |
+| 23 | [Twan Wieringa](https://www.worldcubeassociation.org/persons/2023WIER01) | **1.10** | Netherlands | [Breda Open 2026](https://www.worldcubeassociation.org/competitions/BredaOpen2026) | 1.12, 2.21, 1.04, 1.15, 0.94 |
+| 24 | [Max Tully](https://www.worldcubeassociation.org/persons/2023TULL04) | **1.11** | United Kingdom | [Kewbz UK Championship 2026](https://www.worldcubeassociation.org/competitions/KewbzUKChampionship2026) | 0.89, 0.92, 1.29, 1.11, 1.53 |
+| 25 | [Ruben Norén Gustafsson](https://www.worldcubeassociation.org/persons/2024GUST01) | **1.11** | Sweden | [Nuntorp Open 2026](https://www.worldcubeassociation.org/competitions/NuntorpOpen2026) | 0.86, 1.30, 0.94, 1.84, 1.10 |
+| 26 | [Newken Nguyen (นิวเคน เหงียน)](https://www.worldcubeassociation.org/persons/2020NGUY04) | **1.12** | Canada | [Phitsanulok Big & Sides 2026](https://www.worldcubeassociation.org/competitions/PhitsanulokBigSides2026) | 0.74, 0.99, DNF, 0.75, 1.63 |
+| 27 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) | **1.13** | United States | [Ohio State Madness 2026](https://www.worldcubeassociation.org/competitions/OhioStateMadness2026) | 1.05, 0.96, 1.37, 0.60, 1.40 |
+| 28 | [Yuki Gao](https://www.worldcubeassociation.org/persons/2019GAOY01) | **1.13** | China | [GAN New Zealand Nationals 2026](https://www.worldcubeassociation.org/competitions/NewZealandNationals2026) | 1.00, 1.50, 1.26, 1.09, 1.04 |
+| 29 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | **1.13** | Poland | [Warm Up Niepołomice 2026](https://www.worldcubeassociation.org/competitions/WarmUpNiepolomice2026) | 0.65, 0.95, 1.40, 1.10, 1.34 |
+| 30 | [Yanbo Liu (刘彦博)](https://www.worldcubeassociation.org/persons/2023LIUY14) | **1.13** | China | [Liuzhou Open 2026](https://www.worldcubeassociation.org/competitions/LiuzhouOpen2026) | 1.05, 1.20, 1.15, 1.44, 0.95 |
+| 31 | [Alexey Tsvetkov](https://www.worldcubeassociation.org/persons/2017TSVE02) | **1.14** | Russia | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 1.19, 1.20, 1.03, 3.09, 0.98 |
+| 32 | [Rowan Stough](https://www.worldcubeassociation.org/persons/2022STOU01) | **1.15** | United States | [Sowega Solving 2026](https://www.worldcubeassociation.org/competitions/SowegaSolving2026) | 1.22, 1.36, 1.16, 0.95, 1.07 |
+| 33 | [Connor Johnson](https://www.worldcubeassociation.org/persons/2022JOHN14) | **1.16** | New Zealand | [Christchurch Winter 2026](https://www.worldcubeassociation.org/competitions/ChristchurchWinter2026) | 1.49, 0.84, 1.16, 0.75, 2.33 |
 | 34 | [Qiyu Zhang (张淇奥)](https://www.worldcubeassociation.org/persons/2017ZHAQ04) | **1.17** | China | [Deqing Small & Special 2026](https://www.worldcubeassociation.org/competitions/DeqingSmallSpecial2026) | 1.10, 1.18, 1.18, 1.59, 1.14 |
 | 35 | [Sebastian Lee](https://www.worldcubeassociation.org/persons/2021LEES01) | **1.17** | Australia | [Melbourne Summer 2026](https://www.worldcubeassociation.org/competitions/MelbourneSummer2026) | 0.85, 1.31, 1.21, 1.00, 1.97 |
 | 36 | [Ezra Severson](https://www.worldcubeassociation.org/persons/2023SEVE03) | **1.17** | United States | [Hawaii Championship 2026](https://www.worldcubeassociation.org/competitions/HawaiiChampionship2026) | 1.09, 1.42, 1.20, 1.23, 0.93 |
