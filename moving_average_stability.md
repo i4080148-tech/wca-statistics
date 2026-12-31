@@ -5,7 +5,7 @@
       the same weighting as the Moving average statistic (emphasizes the last ~5 averages).
       Low CV means the person gets about the same average every round; high CV means big swings.
       People with fewer than 5 averages are ignored. Lower is more stable.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### 2x2x2 Cube

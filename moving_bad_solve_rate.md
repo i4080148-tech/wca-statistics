@@ -7,7 +7,7 @@
       1 in 10 solves are at least 20% slower than the median. It breaks ties.
       Exponentially weighted with α = 0.96 per solve (emphasizes the last ~25 solves).
       People with fewer than 25 completed solves are ignored. Lower is better.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### 2x2x2 Cube
