@@ -1,4 +1,4 @@
-Daily-updated **2x2** results statistics, including moving consistency statistics (Moving consistency, Moving bad-solve rate, Moving average stability). Only 2x2 results are imported. Based on [Jonatan Klosko's WCA statistics](https://github.com/jonatanklosko/wca_statistics) and [Justin Barker's fork](https://github.com/JustinTimeCuber/wca_statistics).
+Daily-updated **2x2** results statistics, including moving consistency statistics (Moving consistency, Moving bad-solve rate, Moving average stability). Every page only includes 2x2 results from competitions starting on or after 2 January 2027, except the total sub-2 and sub-1 averages, which count all time. Based on [Jonatan Klosko's WCA statistics](https://github.com/jonatanklosko/wca_statistics) and [Justin Barker's fork](https://github.com/JustinTimeCuber/wca_statistics).
 
 - [Average of 5](average_of_5)
 - [Average of 12](average_of_12)
@@ -17,6 +17,7 @@ Daily-updated **2x2** results statistics, including moving consistency statistic
 - [Moving bad-solve rate](moving_bad_solve_rate)
 - [Moving consistency](moving_consistency)
 - [Smallest difference between a single and an average](smallest_diff_between_single_and_average)
+- [Total sub-2 and sub-1 averages](sub_2_and_sub_1_averages)
 - [Yearly rankings](yearly_rankings)
 
 
