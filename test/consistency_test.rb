@@ -7,6 +7,7 @@ module Mysql2; class Error < StandardError; end; end
 $LOADED_FEATURES << File.expand_path("../core/database.rb", __dir__)
 module Database
   KEEP_EVENTS = %w(222)
+  RESULTS_FROM = "2027-01-02"
   class FakeClient
     def initialize(rows_by_event) = @rows_by_event = rows_by_event
     def query(sql, **_options)

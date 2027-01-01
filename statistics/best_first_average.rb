@@ -13,9 +13,10 @@ class BestFirstAverage < GroupedStatistic
     <<-SQL
       SELECT
         event_id,
+        competition.start_date >= '#{Database::RESULTS_FROM}' recent,
         CONCAT('[', person.name, '](https://www.worldcubeassociation.org/persons/', person.wca_id, ')') person_link,
         average
-      FROM results
+      FROM all_results results
       JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
       JOIN competitions competition ON competition.id = competition_id
       JOIN round_types round_type ON round_type.id = round_type_id
@@ -29,7 +30,7 @@ class BestFirstAverage < GroupedStatistic
         .select { |result| result["event_id"] == event_id }
         .group_by { |result| result["person_link"] }
         .map { |person_link, results| results.first }
-        .select { |result| result["average"] > 0 }
+        .select { |result| result["recent"] == 1 && result["average"] > 0 }
         .sort_by! { |result| result["average"] }
         .first(100)
         .map! do |result|

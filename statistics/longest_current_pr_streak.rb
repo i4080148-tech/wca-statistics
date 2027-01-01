@@ -3,6 +3,7 @@ require_relative "../core/statistic"
 class LongestCurrentPrStreak < Statistic
   def initialize
     @title = "Longest current streak of competitions with a 2x2 personal record"
+    @note = "Results from before the start date still count as the personal record to beat, but the streak itself starts from there."
     @table_header = { "Competitions" => :right, "Person" => :left, "Started at" => :left }
   end
 
@@ -12,9 +13,10 @@ class LongestCurrentPrStreak < Statistic
         CONCAT('[', person.name, '](https://www.worldcubeassociation.org/persons/', person.wca_id, ')') person_link,
         CONCAT('[', competition.cell_name, '](https://www.worldcubeassociation.org/competitions/', competition.id, ')') competition_link,
         event_id,
+        competition.start_date >= '#{Database::RESULTS_FROM}' recent,
         best single,
         average
-      FROM results
+      FROM all_results
       JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
       JOIN competitions competition ON competition.id = competition_id
       JOIN round_types round_type ON round_type.id = round_type_id
@@ -29,6 +31,7 @@ class LongestCurrentPrStreak < Statistic
         pbs_by_event = Hash.new { |hash, key| hash[key] = Hash.new(Float::INFINITY) }
         current_pbs_streak = nil
         person_results.group_by { |result| result["competition_link"] }.each do |competition_link, person_competition_results|
+          recent = person_competition_results.first["recent"] == 1
           current_pbs_streak ||= { count: 0, first_competition: competition_link }
           competition_with_pbs = false
           person_competition_results.each do |result|
@@ -40,7 +43,10 @@ class LongestCurrentPrStreak < Statistic
               end
             end
           end
-          if competition_with_pbs
+          if !recent
+            # Earlier competitions only set the personal records to beat.
+            current_pbs_streak = nil
+          elsif competition_with_pbs
             current_pbs_streak[:count] += 1
           else
             current_pbs_streak[:count] = 0
@@ -50,6 +56,7 @@ class LongestCurrentPrStreak < Statistic
         current_pbs_streak ||= { count: 0 }
         [current_pbs_streak[:count], person_link, current_pbs_streak[:first_competition]]
       end
+      .reject { |count, *_| count == 0 }
       .sort_by! { |current_pbs_streak, _, _, _| -current_pbs_streak }
       .first(1000)
   end

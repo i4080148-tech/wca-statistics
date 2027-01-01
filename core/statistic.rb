@@ -25,11 +25,21 @@ class Statistic
 
     markdown = "## #{@title}\n\n"
     markdown += "*Note: #{@note}*\n" if @note
+    markdown += "*#{period}*\n\n"
     markdown + timestamp.strftime("*Updated on %e %B %Y*\n\n")
   end
 
+  # Which results the page covers. Statistics that read all_results override this.
+  def period
+    "Only includes competitions starting on or after #{Time.parse(Database::RESULTS_FROM).strftime("%-d %B %Y")}."
+  end
+
+  def no_data_message
+    "There isn't enough data for this one yet.\n"
+  end
+
   def markdown
-    top + markdown_table(@table_header, data)
+    top + (data.empty? ? no_data_message : markdown_table(@table_header, data))
   end
   
   def include_rank

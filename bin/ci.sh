@@ -1,16 +1,22 @@
 #!/bin/bash
 
-changed_statistic_files=`git diff --name-only $GITHUB_SHA~1..$GITHUB_SHA | grep 'statistics/' | grep -v 'statistics/index.rb'`
+changed_statistic_files=`git diff --name-only $GITHUB_SHA~1..$GITHUB_SHA | grep '^statistics/' | grep -v 'statistics/index.rb'`
+# Changes to the shared code affect every page, so those need a full run.
+changed_shared_files=`git diff --name-only $GITHUB_SHA~1..$GITHUB_SHA | grep -E '^(core|bin)/|^statistics/abstract/'`
+compute_everything=false
+if [[ "$GITHUB_EVENT_NAME" == "schedule" || "$GITHUB_EVENT_NAME" == "workflow_dispatch" || "$changed_shared_files" != "" ]]; then
+  compute_everything=true
+fi
 
-if [[ "$GITHUB_EVENT_NAME" != "schedule" && "$GITHUB_EVENT_NAME" != "workflow_dispatch" && "$changed_statistic_files" == "" ]]; then
+if [[ "$compute_everything" == "false" && "$changed_statistic_files" == "" ]]; then
   echo "There is nothing to compute."
 else
   # Set up database.
   bin/init.rb
   printf "database: \"wca_statistics\"\nusername: \"root\"\npassword: \"root\"" > database.yml
   bin/update_database.rb
-  # When a cron job compute all statistics, otherwise just the updated and new ones.
-  if [[ "$GITHUB_EVENT_NAME" == "schedule" || "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
+  # Compute all statistics on a cron job or when shared code changed, otherwise just the updated and new ones.
+  if [[ "$compute_everything" == "true" ]]; then
     bin/compute_all.rb || exit 1
   else
     echo "$changed_statistic_files" | while read file; do

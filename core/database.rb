@@ -23,6 +23,9 @@ module Database
   )
   # Only results for these events are imported (see core/dump_filter.rb).
   KEEP_EVENTS = %w(222)
+  # Only results from competitions starting on or after this date are shown on the site.
+  # Change it here to move the start of every statistic.
+  RESULTS_FROM = "2027-01-02"
   INDICES = [
     "CREATE INDEX index_results_on_competition_id_person_id ON results (competition_id, person_id);",
     "CREATE INDEX index_results_on_event_id_person_id ON results (event_id, person_id);",
@@ -31,6 +34,22 @@ module Database
 
   def self.client
     Mysql2::Client.new(DATABASE_CONFIG)
+  end
+
+  # Renames the imported results to all_results and makes results a view of only those from
+  # RESULTS_FROM onwards, which is what the statistics read. all_results is for the few
+  # statistics that need someone's history (e.g. to know what their personal record was).
+  def self.apply_start_date
+    db = self.client
+    db.query("RENAME TABLE results TO all_results")
+    db.query(<<-SQL)
+      CREATE VIEW results AS
+      SELECT result.*
+      FROM all_results result
+      JOIN competitions competition ON competition.id = result.competition_id
+      WHERE competition.start_date >= '#{RESULTS_FROM}'
+    SQL
+    db.query("SELECT COUNT(*) count FROM results").first["count"]
   end
 
   def self.metadata
